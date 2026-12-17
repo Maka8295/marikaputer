@@ -522,7 +522,7 @@
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.27,
+        "diff_pair_width": 0.37,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -690,7 +690,7 @@
         "uuid": "9edbc658-f51d-463a-b66f-2acf678d8bdb"
       }
     ],
-    "used_designators": "#PWR1-5,#PWR7-51,#PWR53-62,#PWR64,#PWR94-105,#PWR110-112,C1-23,C34-36,D1-68,J1-4,J6,L1-3,Q1,R1-13,R15-31,SW1-65,U1-9",
+    "used_designators": "#PWR1-5,#PWR7-66,#PWR94-107,#PWR110-112,#PWR117-119,C1-23,C34-36,C38,D1-68,J1-4,J6,L1-3,Q1,R1-31,SW1-65,TP1-28,U1-9",
     "variants": []
   },
   "sheets": [
